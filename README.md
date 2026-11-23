@@ -132,9 +132,15 @@ A practical Salesforce project involving commercial processes and platform devel
 
 <div align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=deyvid-fabregas&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+**92 commit contributions · 186 total contributions**
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deyvid-fabregas&layout=compact&theme=tokyonight&hide_border=true" />
+<sub>GitHub activity from November 23, 2025 to November 23, 2026.</sub>
+
+[View the live GitHub contribution graph](https://github.com/deyvid-fabregas?tab=overview)
+
+**Languages in public repositories**
+
+<img height="180em" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deyvid-fabregas&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
