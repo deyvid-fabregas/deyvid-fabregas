@@ -132,21 +132,11 @@ A practical Salesforce project involving commercial processes and platform devel
 
 <div align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=deyvid-fabregas&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deyvid-fabregas&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/deyvid-fabregas"><strong>View my live GitHub contribution graph ↗</strong></a>
 
 </div>
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deyvid-fabregas&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
+GitHub's contribution graph is the source of truth for current activity. Third-party stats cards can be cached, incomplete, or unavailable, so I link directly to the live profile instead of showing potentially misleading numbers.
 
 ---
 
