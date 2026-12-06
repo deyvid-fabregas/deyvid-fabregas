@@ -33,7 +33,7 @@ My goal is to grow as a Software Developer and contribute to projects that creat
 
 <div align="center">
 
-![Tech stack](https://skillicons.dev/icons?i=java,spring,python,cs,c,js,html,css,nextjs,prisma,mysql,git,github,vscode)
+![Tech stack](https://skillicons.dev/icons?i=java,spring,python,cs,c,js,ts,html,css,react,nextjs,tailwind,prisma,mysql,docker,git,github,githubactions,vscode)
 
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge)
@@ -58,9 +58,27 @@ SaaS subscription management and plan-change flows built on Salesforce, applying
 
 ### ⏱️ Sistema de Pontos — Time Tracking & Scheduling
 
-Full stack time-clock and shift scheduling system (ponto e escala).
+Full stack time-clock and shift scheduling system (ponto e escala) in Brazilian Portuguese, with team hierarchy, adjustment approval workflows and audit trail.
 
-**Technologies:** Next.js · Prisma · MySQL
+**Main features:**
+
+- Clock-in/out with pauses, transactional duplicate protection and sequential receipt numbering (NSR).
+- Shift scheduling with revision history (who changed what, before and after), shift templates and holidays.
+- Role-based access: Employee, Supervisor, Adjustments Reviewer and CEO, with server-side team scoping.
+- Punch adjustment requests with approval chain by team and self-approval blocking.
+- Leaves and absences (vacation, medical certificate, day off), plus monthly payroll period closing.
+- Daily balances, weekly summary, hour bank and monthly timesheet export (CSV).
+- Geofencing per team (record or block punches) and IP allowlist.
+- Notifications, SMTP reminders and CEO dashboard with indicators.
+
+**Security & quality:**
+
+- Login rate limiting and lockout, 2FA (TOTP) with recovery codes, and privacy/LGPD tooling.
+- Audit log for sensitive actions.
+- CI pipeline with typecheck, lint, unit, integration and HTTP smoke tests on MySQL 8.4.
+- Installable PWA, Docker setup and MySQL backup scripts.
+
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Prisma · MySQL · Docker · GitHub Actions
 
 [![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/deyvid-fabregas/sistema-de-pontos)
 
